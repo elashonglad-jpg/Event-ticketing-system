@@ -1,0 +1,33 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice Wanjiku", "email": "alice@example.com" },
+    { "id": 2, "name": "Brian Mwangi", "email": "brian@example.com" }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Nairobi Music Festival",
+      "venue": "KICC",
+      "date": "2027-01-20",
+      "price": 1500,
+      "capacity": 100
+    },
+    {
+      "id": 2,
+      "title": "Technology Conference",
+      "venue": "Sarit Expo Centre",
+      "date": "2027-02-15",
+      "price": 2500,
+      "capacity": 50
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "userId": 1,
+      "eventId": 1,
+      "quantity": 2,
+      "status": "booked"
+    }
+  ]
+}
